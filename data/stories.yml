@@ -1,0 +1,97 @@
+version: "3.1"
+
+stories:
+- story: التعارف الأساسي
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_about_group
+  - action: utter_ask_about_group
+  - intent: ask_projects
+  - action: utter_ask_projects
+  - intent: thank
+  - action: utter_thank
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: التبرع لمشروع محدد
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_specific_project
+  - action: utter_ask_specific_project
+  - intent: ask_specific_project
+    entities:
+    - project_type: "الأيتام"
+  - action: utter_project_orphans
+  - intent: ask_donate
+  - action: utter_ask_donate
+
+- story: التطوع والاستفسار
+  steps:
+  - intent: ask_volunteer
+  - action: utter_ask_volunteer
+  - intent: ask_volunteer_benefits
+  - action: utter_ask_volunteer_benefits
+  - intent: ask_contact
+  - action: utter_ask_contact
+
+- story: الأخبار والتأثير
+  steps:
+  - intent: ask_news
+  - action: utter_ask_news
+  - intent: ask_success_stories
+  - action: utter_ask_success_stories
+  - intent: ask_impact_numbers
+  - action: utter_ask_impact_numbers
+
+- story: البحث عن مشروع ماء
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "الماء"
+  - action: utter_project_water
+  - intent: ask_donate
+  - action: utter_ask_donate
+  - intent: ask_transparency
+  - action: utter_ask_transparency
+
+- story: الشفافية والإيصال
+  steps:
+  - intent: ask_transparency
+  - action: utter_ask_transparency
+  - intent: ask_donation_receipt
+  - action: utter_ask_donation_receipt
+
+- story: الطوارئ والمناطق
+  steps:
+  - intent: ask_emergency_response
+  - action: utter_ask_emergency_response
+  - intent: ask_working_areas
+  - action: utter_ask_working_areas
+
+- story: التواصل والشراكة
+  steps:
+  - intent: ask_contact
+  - action: utter_ask_contact
+  - intent: ask_partnership
+  - action: utter_ask_partnership
+  - intent: ask_social_media
+  - action: utter_ask_social_media
+
+- story: مسار طويل متكامل
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_about_group
+  - action: utter_ask_about_group
+  - intent: ask_projects
+  - action: utter_ask_projects
+  - intent: ask_specific_project
+    entities:
+    - project_type: "التعليم"
+  - action: utter_project_education
+  - intent: ask_donate
+  - action: utter_ask_donate
+  - intent: goodbye
+  - action: utter_goodbye

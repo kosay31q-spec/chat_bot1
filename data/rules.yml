@@ -1,0 +1,158 @@
+version: "3.1"
+
+rules:
+- rule: الترحيب
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: الوداع
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: الشكر
+  steps:
+  - intent: thank
+  - action: utter_thank
+
+- rule: التعريف بالمجموعة
+  steps:
+  - intent: ask_about_group
+  - action: utter_ask_about_group
+
+- rule: عرض المشاريع
+  steps:
+  - intent: ask_projects
+  - action: utter_ask_projects
+
+- rule: اختيار مشروع محدد
+  steps:
+  - intent: ask_specific_project
+  - action: utter_ask_specific_project
+
+- rule: مشروع الأيتام
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "الأيتام"
+  - action: utter_project_orphans
+
+- rule: مشروع التعليم
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "التعليم"
+  - action: utter_project_education
+
+- rule: المشروع الطبي
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "الطبي"
+  - action: utter_project_medical
+
+- rule: كفالة الأسر
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "الأسر"
+  - action: utter_project_families
+
+- rule: تمكين المرأة
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "المرأة"
+  - action: utter_project_women
+
+- rule: سقيا الماء
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "الماء"
+  - action: utter_project_water
+
+- rule: قرية الحياة
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "السكن"
+  - action: utter_project_village
+
+- rule: الصندوق العام
+  steps:
+  - intent: ask_specific_project
+    entities:
+    - project_type: "العام"
+  - action: utter_project_general
+
+- rule: معلومات التبرع
+  steps:
+  - intent: ask_donate
+  - action: utter_ask_donate
+
+- rule: الشفافية
+  steps:
+  - intent: ask_transparency
+  - action: utter_ask_transparency
+
+- rule: الأخبار
+  steps:
+  - intent: ask_news
+  - action: utter_ask_news
+
+- rule: قصص النجاح
+  steps:
+  - intent: ask_success_stories
+  - action: utter_ask_success_stories
+
+- rule: التطوع
+  steps:
+  - intent: ask_volunteer
+  - action: utter_ask_volunteer
+
+- rule: الشراكة
+  steps:
+  - intent: ask_partnership
+  - action: utter_ask_partnership
+
+- rule: التواصل
+  steps:
+  - intent: ask_contact
+  - action: utter_ask_contact
+
+- rule: وسائل التواصل
+  steps:
+  - intent: ask_social_media
+  - action: utter_ask_social_media
+
+- rule: أرقام التأثير
+  steps:
+  - intent: ask_impact_numbers
+  - action: utter_ask_impact_numbers
+
+- rule: فوائد التطوع
+  steps:
+  - intent: ask_volunteer_benefits
+  - action: utter_ask_volunteer_benefits
+
+- rule: إيصال التبرع
+  steps:
+  - intent: ask_donation_receipt
+  - action: utter_ask_donation_receipt
+
+- rule: مناطق العمل
+  steps:
+  - intent: ask_working_areas
+  - action: utter_ask_working_areas
+
+- rule: الطوارئ
+  steps:
+  - intent: ask_emergency_response
+  - action: utter_ask_emergency_response
+
+- rule: الرد الافتراضي
+  steps:
+  - intent: out_of_scope
+  - action: utter_default

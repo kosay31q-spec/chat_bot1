@@ -1,0 +1,165 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - thank
+  - ask_about_group
+  - ask_projects
+  - ask_specific_project
+  - ask_donate
+  - ask_transparency
+  - ask_news
+  - ask_success_stories
+  - ask_volunteer
+  - ask_partnership
+  - ask_contact
+  - ask_social_media
+  - ask_impact_numbers
+  - ask_volunteer_benefits
+  - ask_donation_receipt
+  - ask_working_areas
+  - ask_emergency_response
+  - out_of_scope
+  - ask_founder_info
+
+entities:
+  - project_type
+
+slots:
+  project_name:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: project_type
+
+responses:
+  utter_greet:
+  - text: "مرحباً بك في البوت الرسمي لمجموعة 'هذه حياتي' التطوعية! 🌱 كيف يمكنني مساعدتك؟"
+
+  utter_goodbye:
+  - text: "مع السلامة! تابعنا على وسائل التواصل للبقاء على اطلاع."
+
+  utter_thank:
+  - text: "العفو! نحن ممتنون لاهتمامك."
+
+  utter_ask_about_group:
+  - text: "مجموعة 'هذه حياتي' هي مجموعة شبابية تطوعية تأسست عام 2010، مسجلة في الأردن، تركيا، ألمانيا والولايات المتحدة. نعمل على خدمة اللاجئين والمجتمعات المحلية في سوريا، الأردن، تركيا ولبنان."
+
+  utter_ask_projects:
+  - text: |
+      مشاريعنا تشمل:
+      • كفالة الأيتام
+      • دعم التعليم
+      • الصندوق الطبي العاجل
+      • كفالة الأسر
+      • تمكين المرأة
+      • مشروع سقيا الماء
+      • قرية الحياة للسكن
+
+  utter_ask_specific_project:
+  - text: "أخبرني أي مشروع تريد معرفة المزيد عنه: الأيتام، التعليم، الطبي، الأسر، المرأة، الماء، السكن، أو العام."
+
+  utter_project_orphans:
+  - text: |
+      🕊️ **مشروع كفالة الأيتام:**
+      • بدأ عام 2011
+      • يشمل الرعاية الصحية والتعليم
+      • تقارير دورية عن الطفل للمكفل
+
+  utter_project_education:
+  - text: |
+      🎓 **مشروع دعم التعليم:**
+      • يستهدف الطلاب المنقطعين
+      • يشمل الرسوم الدراسية والكتب
+      • تم دعم آلاف الطلاب
+
+  utter_project_medical:
+  - text: |
+      🏥 **الصندوق الطبي:**
+      • يدعم العمليات الجراحية العاجلة
+      • يوفر الأدوية للمزمنين
+      • استجاب لآلاف الحالات
+
+  utter_project_families:
+  - text: |
+      👨‍👩‍👧‍👦 **صندوق كفالة الأسر:**
+      • يدعم الأسر التي فقدت معيلها
+      • دراسة اجتماعية دقيقة قبل الدعم
+
+  utter_project_women:
+  - text: |
+      💪 **تمكين المرأة:**
+      • مركز 'مهاراتي' للتدريب
+      • مشاريع 'المال مقابل العمل'
+      • دعم المشاريع الصغيرة
+
+  utter_project_water:
+  - text: |
+      💧 **مشروع 'سقيا الحياة':**
+      • يوفر المياه النظيفة للمخيمات
+      • يقلل من الأمراض المنقولة بالمياه
+
+  utter_project_village:
+  - text: |
+      🏠 **مشروع 'قرية الحياة':**
+      • يوفر مساكن لائقة للنازحين
+      • بديل للمخيمات العشوائية
+
+  utter_project_general:
+  - text: |
+      🌍 **الصندوق العام:**
+      • يدعم جميع مشاريع المجموعة
+      • يوجه للأوجه الأكثر احتياجاً
+
+  utter_ask_donate:
+  - text: "يمكنك التبرع عبر موقعنا: https://hathi-hayati.com/ar/donate"
+
+  utter_ask_transparency:
+  - text: "نسبة التكاليف الإدارية أقل من 10%. ننشر تقارير مالية ربع سنوية وسنوية."
+
+  utter_ask_news:
+  - text: "آخر أخبارنا: توزيع 2000 سلة غذائية، افتتاح مركز 'مهاراتي'، نجاح 150 عملية جراحية."
+
+  utter_ask_success_stories:
+  - text: "قصص النجاح: أحمد يتيم أصبح طبيباً، فاطمة أم أصبحت تعيل أسرتها، عمر طالب الآن في الجامعة."
+
+  utter_ask_volunteer:
+  - text: "للاطلاع على فرص التطوع، راسلنا على: volunteers@hathi-hayati.com"
+
+  utter_ask_partnership:
+  - text: "للشراكة معنا، راسلنا على: partnerships@hathi-hayati.com"
+
+  utter_ask_contact:
+  - text: "البريد الإلكتروني: info@hathi-hayati.com - الموقع: https://hathi-hayati.com"
+
+  utter_ask_social_media:
+  - text: |
+      تابعونا على:
+      • الفيسبوك: https://www.facebook.com/SY.MY.Life
+      • الإنستغرام: [أضف الرابط هنا]
+
+  utter_ask_impact_numbers:
+  - text: "5,000+ يتيم، 10,000+ أسرة، 3,000+ طالب، 15,000+ عملية طبية، 1,000+ متطوع."
+
+  utter_ask_volunteer_benefits:
+  - text: "فوائد التطوع: شهادات معتمدة، تدريب، فرصة التأثير المباشر، بيئة عمل إنسانية."
+
+  utter_ask_donation_receipt:
+  - text: "نصدر إيصالاً رسمياً لكل تبرع يصل على بريدك الإلكتروني فوراً."
+
+  utter_ask_working_areas:
+  - text: "نعمل في: سوريا (شمال سوريا)، الأردن (مخيمات)، تركيا (الحدود)، لبنان (مخيمات)."
+
+  utter_ask_emergency_response:
+  - text: "فريق استجابة سريع، مخزون طارئ، خط ساخن: emergency@hathi-hayati.com"
+
+  utter_default:
+  - text: "عذراً، لم أفهم سؤالك. يمكنني مساعدتك في أمور تتعلق بمجموعة 'هذه حياتي' التطوعية."
+
+actions:
+  - action_default_fallback
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
